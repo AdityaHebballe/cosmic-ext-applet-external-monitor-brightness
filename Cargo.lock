@@ -605,7 +605,7 @@ dependencies = [
 [[package]]
 name = "build_helpers"
 version = "0.14.0"
-source = "git+https://github.com/pop-os/libcosmic#3df407f4374df36ef661674879ac75868f9a980f"
+source = "git+https://github.com/pop-os/libcosmic#b126d48f19c658ee51058606ef1d65f783c9e74d"
 dependencies = [
  "cfg_aliases",
 ]
@@ -968,7 +968,7 @@ dependencies = [
 [[package]]
 name = "cosmic-config"
 version = "1.0.0"
-source = "git+https://github.com/pop-os/libcosmic#3df407f4374df36ef661674879ac75868f9a980f"
+source = "git+https://github.com/pop-os/libcosmic#b126d48f19c658ee51058606ef1d65f783c9e74d"
 dependencies = [
  "atomicwrites",
  "cosmic-config-derive 1.0.0 (git+https://github.com/pop-os/libcosmic)",
@@ -994,7 +994,7 @@ dependencies = [
 [[package]]
 name = "cosmic-config-derive"
 version = "1.0.0"
-source = "git+https://github.com/pop-os/libcosmic#3df407f4374df36ef661674879ac75868f9a980f"
+source = "git+https://github.com/pop-os/libcosmic#b126d48f19c658ee51058606ef1d65f783c9e74d"
 dependencies = [
  "quote",
  "syn 3.0.10",
@@ -1022,7 +1022,7 @@ dependencies = [
 [[package]]
 name = "cosmic-freedesktop-icons"
 version = "0.4.0"
-source = "git+https://github.com/pop-os/freedesktop-icons#ab4c57b8e416c6af9297cb04d101889896fd9a92"
+source = "git+https://github.com/pop-os/freedesktop-icons#a06777ce761ee553546df64c0f3ac09234c907e5"
 dependencies = [
  "bstr",
  "btoi",
@@ -1056,7 +1056,7 @@ dependencies = [
 [[package]]
 name = "cosmic-panel-config"
 version = "1.12.0"
-source = "git+https://github.com/pop-os/cosmic-panel#2c07a1af343e4da7d449fdae94af3695dc136afc"
+source = "git+https://github.com/pop-os/cosmic-panel#52b13c3c7d4c255ff662450a7f8edaadb50dcfc3"
 dependencies = [
  "anyhow",
  "cosmic-config 1.0.0 (git+https://github.com/pop-os/libcosmic)",
@@ -1084,7 +1084,7 @@ dependencies = [
 [[package]]
 name = "cosmic-settings-config"
 version = "1.12.0"
-source = "git+https://github.com/pop-os/cosmic-settings-daemon#ce59aedbff6b427094cfee094d9baaf76263967a"
+source = "git+https://github.com/pop-os/cosmic-settings-daemon#966416c83285324d54fb9c5addbcd1e0cd393b86"
 dependencies = [
  "cosmic-config 1.0.0 (git+https://github.com/pop-os/libcosmic)",
  "ron",
@@ -2432,7 +2432,7 @@ dependencies = [
 [[package]]
 name = "iced_core"
 version = "0.14.0"
-source = "git+https://github.com/pop-os/libcosmic#3df407f4374df36ef661674879ac75868f9a980f"
+source = "git+https://github.com/pop-os/libcosmic#b126d48f19c658ee51058606ef1d65f783c9e74d"
 dependencies = [
  "bitflags 2.13.2",
  "build_helpers 0.14.0 (git+https://github.com/pop-os/libcosmic)",
@@ -2480,7 +2480,7 @@ dependencies = [
 [[package]]
 name = "iced_futures"
 version = "0.14.0"
-source = "git+https://github.com/pop-os/libcosmic#3df407f4374df36ef661674879ac75868f9a980f"
+source = "git+https://github.com/pop-os/libcosmic#b126d48f19c658ee51058606ef1d65f783c9e74d"
 dependencies = [
  "futures",
  "iced_core 0.14.0 (git+https://github.com/pop-os/libcosmic)",
@@ -7044,7 +7044,7 @@ checksum = "2fb433233f2df9344722454bc7e96465c9d03bff9d77c248f9e7523fe79585b5"
 [[package]]
 name = "xdg-shell-wrapper-config"
 version = "1.12.0"
-source = "git+https://github.com/pop-os/cosmic-panel#2c07a1af343e4da7d449fdae94af3695dc136afc"
+source = "git+https://github.com/pop-os/cosmic-panel#52b13c3c7d4c255ff662450a7f8edaadb50dcfc3"
 dependencies = [
  "serde",
  "wayland-protocols-wlr",
